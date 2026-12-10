@@ -385,6 +385,7 @@ label.delete:has(input:checked),
 .modal-header .delete {
     flex: 1;
     padding: 16px 20px;
+    position: relative;
     border: none;
     background: transparent;
     color: var(--text-sub);
@@ -395,7 +396,11 @@ label.delete:has(input:checked),
     transition: var(--transition);
     white-space: nowrap;
 }
-
+.modal-header .delete label:after {
+	content: "";
+	position: absolute;
+	inset: 0;
+}
 .modal-header .delete label {
     border: none;
     background: none;
